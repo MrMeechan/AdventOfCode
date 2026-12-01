@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+
+# PyCharm settings
+.idea/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+
+# Advent of Code input files
+*.txt
+*.csv

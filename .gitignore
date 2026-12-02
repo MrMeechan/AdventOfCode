@@ -1,5 +1,5 @@
 # Virtual environments
-.venv/
+.venvHome/
 venv/
 
 # PyCharm settings
